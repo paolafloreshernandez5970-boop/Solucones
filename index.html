@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soluciones Integrales para Laboratorio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo Soluciones Integrales">
+    </header>
+
+    <nav>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('inicio')">Inicio</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('productos')">Catálogo</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('contacto')">Ubicación</a>
+        <a href="javascript:void(0)" onclick="mostrarSeccion('carrito-seccion')" class="nav-carrito">🛒 Ver Carrito</a>
+    </nav>
+
+    <main>
+        <section id="inicio" class="seccion-contenido">
+            <div class="hero-inicio">
+                <h1>Bienvenido a Soluciones Integrales para Laboratorio</h1>
+                <p class="subtitulo-hero">Tu aliado estratégico en suministros científicos en Puebla y Cholula.</p>
+            </div>
+
+            <div class="contenedor-mision-vision">
+                <div class="tarjeta-info bloque-mision">
+                    <div class="icono-grande">🚀</div>
+                    <h2>Misión</h2>
+                    <p>Proveer soluciones de alta calidad en equipos y reactivos, impulsando el desarrollo científico con servicio personalizado.</p>
+                </div>
+                <div class="tarjeta-info bloque-vision">
+                    <div class="icono-grande">👁️</div>
+                    <h2>Visión</h2>
+                    <p>Ser la comercializadora líder y más confiable en el sector de laboratorios a nivel regional para el 2030.</p>
+                </div>
+            </div>
+
+            <div class="seccion-valores">
+                <h2 class="titulo-valores">Nuestros Valores Fundamentales</h2>
+
+                <div class="contenedor-valores-grid">
+                    <div class="tarjeta-valor">
+                        <div class="icono-valor">⚖️</div>
+                        <h3>Integridad</h3>
+                        <p>Actuamos con honestidad y transparencia en cada proceso.</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <div class="icono-valor">💡</div>
+                        <h3>Innovación</h3>
+                        <p>Buscamos constantemente las mejores soluciones tecnológicas.</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <div class="icono-valor">🤝</div>
+                        <h3>Compromiso</h3>
+                        <p>Dedicación total al éxito y necesidades de nuestros clientes.</p>
+                    </div>
+                    <div class="tarjeta-valor">
+                        <div class="icono-valor">🔬</div>
+                        <h3>Calidad Científica</h3>
+                        <p>Garantizamos productos que cumplen los más altos estándares.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="productos" class="seccion-contenido" style="display: none;">
+            <div class="titulo-catalogo">
+                <h2>Nuestro Catálogo</h2>
+                <p>Selecciona una categoría para añadir productos a tu carrito:</p>
+            </div>
+            <div class="contenedor-productos">
+                <div class="tarjeta" onclick="mostrarDetalle('detalle-reactivos')">
+                    <img src="reactivos.jpg" alt="Reactivos">
+                    <h3>Reactivos</h3>
+                    <p>Click para ver lista</p>
+                </div>
+                <div class="tarjeta" onclick="mostrarDetalle('detalle-vidrieria')">
+                    <img src="vidrieria.jpg" alt="Vidriería">
+                    <h3>Vidriería</h3>
+                    <p>Click para ver lista</p>
+                </div>
+                <div class="tarjeta" onclick="mostrarDetalle('detalle-equipos')">
+                    <img src="equipos.jpg" alt="Equipos">
+                    <h3>Equipos e Instrumentos</h3>
+                    <p>Click para ver lista</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="detalle-reactivos" class="seccion-detalle" style="display: none;">
+            <button class="btn-cerrar" onclick="mostrarSeccion('productos')">✖ Volver</button>
+            <h2>Catálogo de Reactivos</h2>
+            <table>
+                <thead><tr><th>Producto</th><th>Precio</th><th>Acción</th></tr></thead>
+                <tbody>
+                    <tr><td>Alcohol Isopropílico (1L)</td><td>$180.00</td><td><button class="btn-add" onclick="agregarAlCarrito('Alcohol Isopropílico', 180)">Añadir</button></td></tr>
+                    <tr><td>Ácido Sulfúrico (500ml)</td><td>$350.00</td><td><button class="btn-add" onclick="agregarAlCarrito('Ácido Sulfúrico', 350)">Añadir</button></td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="detalle-vidrieria" class="seccion-detalle" style="display: none;">
+            <button class="btn-cerrar" onclick="mostrarSeccion('productos')">✖ Volver</button>
+            <h2>Catálogo de Vidriería</h2>
+            <table>
+                <thead><tr><th>Producto</th><th>Precio</th><th>Acción</th></tr></thead>
+                <tbody>
+                    <tr><td>Matraz Erlenmeyer (250ml)</td><td>$145.00</td><td><button class="btn-add" onclick="agregarAlCarrito('Matraz Erlenmeyer', 145)">Añadir</button></td></tr>
+                    <tr><td>Vaso de Precipitado (500ml)</td><td>$110.00</td><td><button class="btn-add" onclick="agregarAlCarrito('Vaso de Precipitado', 110)">Añadir</button></td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="detalle-equipos" class="seccion-detalle" style="display: none;">
+            <button class="btn-cerrar" onclick="mostrarSeccion('productos')">✖ Volver</button>
+            <h2>Equipos e Instrumentos</h2>
+            <table>
+                <thead><tr><th>Equipo</th><th>Precio</th><th>Acción</th></tr></thead>
+                <tbody>
+                    <tr><td>Balanza Analítica Ohaus</td><td>$12500.00</td><td><button class="btn-add" onclick="agregarAlCarrito('Balanza Analítica', 12500)">Añadir</button></td></tr>
+                    <tr><td>Microscopio Binocular Velab</td><td>$8900.00</td><td><button class="btn-add" onclick="agregarAlCarrito('Microscopio Binocular', 8900)">Añadir</button></td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="carrito-seccion" class="seccion-contenido" style="display: none;">
+            <h2>🛒 Tu Pedido</h2>
+            <div id="lista-carrito"></div>
+            <div class="total-contenedor">
+                <h3>Total a Pagar: $<span id="monto-total">0.00</span></h3>
+            </div>
+            <div class="datos-envio">
+                <h3>👤 Datos del Cliente / Empresa</h3>
+                <input type="text" id="nombre-cliente" placeholder="Nombre completo o Razón Social">
+
+                <h3>💳 Forma de Pago</h3>
+                <select id="forma-pago" onchange="gestionarCamposEnvio()">
+                    <option value="Transferencia SPEI">Transferencia Interbancaria (SPEI)</option>
+                    <option value="Efectivo contra entrega">Efectivo contra entrega</option>
+                </select>
+
+                <div id="contenedor-direccion">
+                    <h3>🚚 Datos de Envío</h3>
+                    <input type="text" id="direccion-envio" placeholder="Dirección completa (Calle, Número, Colonia)">
+                    <input type="text" id="referencias" placeholder="Referencias de la ubicación">
+                </div>
+            </div>
+
+            <button class="btn-whatsapp" onclick="enviarPedidoWhatsApp()">✅ Confirmar Pedido por WhatsApp</button>
+        </section>
+
+        <section id="contacto" class="seccion-contenido" style="display: none;">
+            <h2 style="text-align: center;">📍 Nuestra Ubicación</h2>
+            <div class="direccion-box" style="text-align: center; margin-top: 20px; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                <p>Calle Principal S/N, San Andrés Cholula, Puebla.</p>
+                <p><em>Atención previa cita para entregas personales y demostraciones.</em></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
